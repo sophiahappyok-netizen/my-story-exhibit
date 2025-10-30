@@ -147,7 +147,7 @@ export default function PoetryPage() {
       <ContentGrid>
         {/* 이미지 섹션 */}
         <SectionContainer>
-          <SectionTitle>이미지</SectionTitle>
+          <SectionTitle>앞을 보고 걷는법</SectionTitle>
           <Grid>
             {/* 이미지 목록 렌더링 - map으로 반복 */}
             {poetryImages.map((img) => (
