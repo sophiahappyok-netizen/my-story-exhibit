@@ -2,11 +2,10 @@
 export const dotlineImages = [
   { title: '점선면 이미지 1', src: '/images/dotline1.jpg' },
   { title: '점선면 이미지 2', src: '/images/dotline2.jpg' },
-  { title: '점선면 이미지 3', src: '/images/dotline3.jpg' },
 ]
 
 export const dotlineAudio = [
-  { id: 'da1', title: '점선면 음악', src: '/audio/New_Project.wav' },
+  { id: 'da1', title: '점선면 음악', src: '/audio/New_Project.mp3' },
 ]
 
 // 시 페이지 데이터
